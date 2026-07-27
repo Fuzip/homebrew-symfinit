@@ -1,11 +1,22 @@
-# homebrew-symfinit
+# Homebrew symfinit
 
-Homebrew tap for [symfinit](https://github.com/Fuzip/symfinit), a CLI installer that scaffolds a new Symfony project pre-configured with Docker.
+[Homebrew Formula](https://brew.sh) for [symfinit](https://github.com/Fuzip/symfinit) (macOS and Linux).
 
 ## Installation
+
+Be sure to have Homebrew installed then run:
 
 ```sh
 brew install fuzip/symfinit
 ```
 
-The `Formula/symfinit.rb` file is updated automatically by [symfinit's release workflow](https://github.com/Fuzip/symfinit/blob/main/.github/workflows/release.yml) whenever a new version is tagged — no manual maintenance needed.
+Or you can tap the repository and install the formula:
+
+```sh
+brew tap fuzip/symfinit
+brew install symfinit
+```
+
+## Credits
+
+Created by [Fuzip](https://github.com/Fuzip).
