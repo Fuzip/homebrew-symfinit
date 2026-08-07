@@ -1,7 +1,6 @@
 class Symfinit < Formula
   desc "CLI installer that scaffolds a new Symfony project pre-configured with Docker"
   homepage "https://github.com/Fuzip/symfinit"
-  version "1.0.2"
   license "MIT"
 
   on_macos do
