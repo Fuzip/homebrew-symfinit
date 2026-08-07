@@ -1,28 +1,28 @@
 class Symfinit < Formula
   desc "CLI installer that scaffolds a new Symfony project pre-configured with Docker"
   homepage "https://github.com/Fuzip/symfinit"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.1/symfinit-macos-aarch64"
-      sha256 "30d542c88542a9a3289e9c7d5c1397d994fbc431d4e7b099fc7830c03c73cfe2"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.2/symfinit-macos-aarch64"
+      sha256 "c86dcd1a2dc9624e4fae9658faea8b89860d190a4bcb95be3ba4851e42fffef8"
     end
     on_intel do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.1/symfinit-macos-x86_64"
-      sha256 "1bd52eb79fed42dd591c31f110ef6fd88cb629dec7ff7650378f62a012d067d5"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.2/symfinit-macos-x86_64"
+      sha256 "bfee23704b4f7f1c6b1e05da509350c5d339045383d1e09021596beb6543718b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.1/symfinit-linux-aarch64"
-      sha256 "ab8496413eed3e7b31769b0b6accaba33f991c9c655cb76237ab579712b219f6"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.2/symfinit-linux-aarch64"
+      sha256 "51d3f22489076ccff3239e8ef6df287c6025cf4f9766ea703530eeebeb584320"
     end
     on_intel do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.1/symfinit-linux-x86_64"
-      sha256 "d6ed4f6c0d8a228d1586b2325c72bd8875bb058aa9e37c503c9e65157ba8ced7"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.2/symfinit-linux-x86_64"
+      sha256 "536863446008ed212ba3561bf432298bf37322a08bd8e6bf392e53d09db590da"
     end
   end
 
