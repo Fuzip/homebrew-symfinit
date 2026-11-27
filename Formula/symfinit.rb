@@ -5,23 +5,23 @@ class Symfinit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.3/symfinit-macos-aarch64"
-      sha256 "d0a30511255ae7fbcff1ac659d67f8f8503bccced79f383b82fe0d214f2db7df"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.5/symfinit-macos-aarch64"
+      sha256 "0ad3acb46a999ffc6454dec70d764a20fd5158fc9761427fae3d9433d9ee0f32"
     end
     on_intel do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.3/symfinit-macos-x86_64"
-      sha256 "3f95d21592852bf10b4b4565cc2b84734a5a001225a77aed3b9e1e8c6b71abf1"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.5/symfinit-macos-x86_64"
+      sha256 "d405294f9c0674d3fca2c9addc05206e3ce9596736bb5017950bd0a745cbf23d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.3/symfinit-linux-aarch64"
-      sha256 "7b7994675471c76823e1cfc83514c165c9a9c7b910cefbf2c60fee94788eda58"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.5/symfinit-linux-aarch64"
+      sha256 "4490008e891a0310493be47625d150c5570c57269e3eb07fbd8f136350f7affe"
     end
     on_intel do
-      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.3/symfinit-linux-x86_64"
-      sha256 "353c3522a4820acda2835f52660df25357ebea371f1ab9c3a0861cfc73a24622"
+      url "https://github.com/Fuzip/symfinit/releases/download/v1.0.5/symfinit-linux-x86_64"
+      sha256 "2d1a1544d797c015736acb212b3ba70aed3d9f3e66b804275f4fb3529c76bec1"
     end
   end
 
